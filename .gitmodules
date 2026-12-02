@@ -3,9 +3,9 @@
 	url = https://github.com/LORD-MicroStrain/microstrain_inertial_msgs_common.git
 [submodule "microstrain_inertial_driver/microstrain_inertial_driver_common"]
 	path = microstrain_inertial_driver/microstrain_inertial_driver_common
-	# TODO: switch back to LORD-MicroStrain once the async raw file writer and clock bias fix are upstream
+	# TODO: switch back to LORD-MicroStrain once the Firefly fixes are upstream
 	url = https://github.com/fireflyautomatix/microstrain_inertial_driver_common.git
-	branch = bugfix/fix-gps-data-interrupted-while-recording
+	branch = firefly-main
 [submodule "microstrain_inertial_rqt/microstrain_inertial_rqt_common"]
 	path = microstrain_inertial_rqt/microstrain_inertial_rqt_common
 	url = https://github.com/LORD-MicroStrain/microstrain_inertial_rqt_common.git
